@@ -3,7 +3,7 @@
 
 package:
   name: r-conf.design
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: a178552dc68d98f9ffee5ca78379da3d58158ea0818037bb293d603925ed6d1b
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
